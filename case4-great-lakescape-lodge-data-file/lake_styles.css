@@ -1,0 +1,139 @@
+﻿@charset "utf-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Ye Zhou
+   Date:   2025/9/29
+   
+   Filename: lake_styles.css
+
+*/
+/*import font*/
+@font-face {
+      font-family:"cac_champagne";
+      src: url(cac_champagne.ttf);
+}
+/*ul style*/
+ul{   list-style-type: none;
+      padding-left: 20px;
+      font-size: 18px;
+      color:white;
+      line-height: 30px;
+}
+/* the rest of a style */
+a{
+      color:rgb(206, 193, 193);
+      font-weight: bold;
+      text-decoration: none;
+}
+/*section leftcol  h1 style*/
+section#leftcol > h1{
+      font-family:"cac_champagne", serif;
+      font-size: 40px;
+      color:white;
+      text-align: justify;
+      margin-top: 20px;
+      margin-bottom: 20px;
+}
+/*section leftcol background-color style*/
+section#leftcol{
+      background-color:gray;
+      padding: 20px;
+      border-radius: 0px;
+}
+/*section leftcol p style*/
+section#leftcol > p{
+      font-size: 18px;
+      color:white;
+      text-align: justify;
+      line-height: 30px;
+}
+/*section leftcol asdie notes style */
+section#leftcol > aside#notes{
+      background-color:pink;
+      padding: 10px;
+      border-radius: 15px;
+}
+/*section leftcol aside events style*/
+section#leftcol > aside#events{
+      color: white;
+      background-color:rgb(222, 222, 60);
+      padding: 10px;
+      border-radius: 15px;
+}
+/*aside h1 style*/
+.aside_h1{
+      font-size: 30px;
+      color:white;
+      text-align: center;
+      margin-top: 0px;
+      margin-bottom: 20px;
+}
+/*aside a style*/
+.aside_a{
+      color:purple;
+      font-weight: bold;
+      text-decoration: underline;
+}
+/*footer style*/
+footer{
+      background-color:grey;
+      color:white;
+      font-style: italic;
+      text-align: center;
+      font-size: 1.2em;
+      font-weight:lighter;
+      border-radius: 0;
+      /*margin-top: 20px;
+      margin-bottom: 20px;*/
+}
+/*section rightcol style*/
+section#rightcol{
+      background-color:purple;
+      padding: 20px;
+      border-radius: 0px;
+      overflow: hidden;
+}
+/*rightcol h2 style*/
+.rightcol_h2{
+      font-family:"cac_champagne", serif;
+      font-size: 30px;
+      color:white;
+      text-align: justify;
+      margin-top: 0px;
+      margin-bottom: 20px;
+}
+/* rightcol blockquote style*/
+section#rightcol > blockquote{      
+      font-size: 18px;
+      color:pink;
+      text-align:unset;
+      line-height: 30px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+}
+/* rightcol nav style*/
+section#rightcol nav {
+    display: block;
+}
+/* mouse hover effect */
+a:hover {   
+      color:rgb(255, 255, 255);
+      text-decoration: underline;
+}
+/*mouse click effect*/
+a:active {
+      color:rgb(0, 0, 0);
+      text-decoration: underline;
+}
+/* left-rignt yellow border*/
+.yellow-border-container {
+    margin:0 auto;
+    border-left: 20px solid #171302;  
+    border-right: 20px solid #1d1702; 
+    background: transparent;  
+    box-sizing: border-box;
+}
